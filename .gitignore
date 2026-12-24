@@ -1,0 +1,27 @@
+# Generated binaries, local build trees and packages
+/build/
+/dist/
+/xrealair/bin/
+*.exe
+*.dll
+*.obj
+*.pdb
+*.exp
+*.lib
+*.ilk
+*.zip
+
+# Hardware and runtime diagnostics
+*.vrchap
+*.vrpath
+*.log
+*.dmp
+*.etl
+*.user
+.vs/
+__pycache__/
+*.pyc
+.env
+.env.*
+Thumbs.db
+Desktop.ini
