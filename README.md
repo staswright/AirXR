@@ -4,6 +4,12 @@ Air XR turns the original XREAL Air glasses into a seated, three-axis SteamVR he
 
 **Experimental.** The original Air and Star Citizen motivated this project. It tracks yaw, pitch and roll. It cannot track leaning, walking or motion controllers. Use a gamepad, keyboard, mouse or flight controls. The software is independent of XREAL, Valve, Meta and Roberts Space Industries.
 
+<p align="center">
+  <img src="docs/air-xr.png" width="440" alt="Air XR control panel showing stereo mode, recenter and pitch controls, the expanded gyro graph and Star Citizen launch controls">
+  <br>
+  <em>Air XR with the gyro panel expanded. Connection status and motion readings are simulated.</em>
+</p>
+
 ## Before you start
 
 - Original XREAL Air with USB ID `3318:0424`. Other models have not been validated.
